@@ -1,0 +1,95 @@
+*
+{
+    margin:0;
+    padding:0;
+}
+body
+{
+line-height: 1.6;
+background-color: rgb(115, 198, 220);
+color: #333;
+}
+header
+{
+    background: #3081de;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav a{
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 16px;
+    
+}
+#about img{
+    margin: 20px;
+    padding: 20px;
+    width: 130px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid rgba(5, 16, 219, 0.34);
+}
+div{
+    margin: 25px;
+}
+.Projects{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+}
+.projectcard
+{
+    background-color: rgb(236, 9, 9);
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    -webkit-box-shadow: 8px 12px 2px 0px rgba(66, 68, 90, 1);
+    -moz-box-shadow: 8px 12px 2px 0px rgba(66, 68, 90, 1);
+     box-shadow: 8px 12px 2px 0px rgba(66, 68, 90, 1);
+    transition: transform 0.2s;
+}
+.projectcard a{
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+label{
+    display: block;
+    font-weight: bold;
+
+}
+form{
+    margin: 25px;
+    text-align: center;
+}
+span{
+    color: red;
+}
+input[type="text"],input[type="tel"],input[type="password"],input[type="email"],input[type="text"]
+{
+    height: 40px;
+    width: 300px;
+}
+select{
+    height: 40px;
+    width: 300px;
+    color: blue;
+}
+input[type="submit"]
+{
+    background-color: green;
+    color: white;
+    width: 300px;
+    height: 30px;
+    border: 0;
+    border-radius: 10px;
+}
+form{
+    border: 3px solid orange;
+    width: 300px;
+    margin-left: 470px;
+    padding: 2px;
+}
